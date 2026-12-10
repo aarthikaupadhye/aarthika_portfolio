@@ -1,0 +1,29 @@
+/* Dedicated case studies share the main portfolio’s monochrome typography. */
+.project-page { color: #e8ecf2; font-family: var(--mono); background: radial-gradient(ellipse at 85% 0%, #151922 0, #06080c 38%, #000 75%); min-height: 100vh; }
+.project-top { max-width: 1140px; margin: 0 auto; padding: 26px clamp(18px, 5vw, 64px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px; border-bottom: 1px solid rgba(255,255,255,.14); }
+.back-link, .project-brand { text-decoration: none; color: #cfd6e0; font-size: 12px; line-height: 1.6; }
+.back-link { border-bottom: 1px solid rgba(207,214,224,.4); padding-bottom: 4px; }
+.back-link:hover, .project-brand:hover { color: white; }
+.project-page a:focus-visible { outline: 2px solid #e8ecf2; outline-offset: 5px; }
+.project-brand { text-transform: uppercase; letter-spacing: .13em; }
+.project-content { max-width: 1140px; padding: clamp(34px, 7vh, 80px) clamp(18px, 5vw, 64px) 30px; }
+.case-hero { margin-bottom: 38px; }
+.case-hero h1 { font-size: clamp(38px, 7vw, 84px); font-weight: 600; line-height: 1.04; letter-spacing: -.045em; color: #fff; margin: 20px 0; overflow-wrap: anywhere; }
+.case-hero h1 span { color: #7d8898; }
+.case-stats { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 30px 0 0; }
+.case-stats div { min-width: 0; }
+.case-stats b { overflow-wrap: anywhere; }
+.case-stats span { line-height: 1.55; }
+.case-section { margin-bottom: 20px; }
+.case-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.case-flow { list-style: none; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.case-flow li { display: flex; align-items: flex-start; gap: 16px; border: 1px solid rgba(255,255,255,.12); padding: 18px; background: rgba(255,255,255,.025); }
+.flow-num { color: #8f99a8; font-size: 12px; margin-top: 2px; }
+.case-flow h4 { color: #fff; font-size: 14px; margin-bottom: 8px; }
+.case-flow p { color: #aab3c0; font-size: 13px; line-height: 1.7; }
+.case-related { margin-top: 54px; }
+.case-related h2 { font-size: clamp(24px,4vw,36px); }
+.case-footer { margin-top: 40px; border-top: 1px solid rgba(255,255,255,.16); padding: 24px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.case-footer span { color: #8f99a8; font-size: 11px; }
+@media (max-width: 680px) { .case-grid, .case-flow { grid-template-columns: minmax(0,1fr); } .case-stats { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; } .case-stats div { padding: 12px 8px; } .case-stats b { font-size: 16px; } .case-stats span { font-size: 10px; letter-spacing: 0; } .project-top { padding-top: 18px; padding-bottom: 18px; } }
+@media (max-width: 350px) { .case-stats { grid-template-columns: minmax(0,1fr); } }

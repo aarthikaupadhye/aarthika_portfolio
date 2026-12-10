@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aarthika — national karate athlete, data science student and NSS Best Volunteer Awardee." />
+  <title>Aarthika — Karate Athlete &amp; Data Science Student</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Living ASCII portrait (fixed background) -->
+  <canvas id="wallpaper" aria-label="Living ASCII portrait of Aarthika"></canvas>
+  <div class="dim" aria-hidden="true"></div>
+
+  <!-- Hero caption (fades out as you scroll) -->
+  <main class="hero">
+    <p class="eyebrow">National Karate Athlete &times; Data Science Student</p>
+    <h1 class="name">Aarthika Upadhye</h1>
+    <nav class="links" aria-label="Portfolio sections">
+      <a href="#data-science">Data Science</a>
+      <a href="#karate">Karate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </main>
+  <a class="scroll-cue" href="#career" aria-label="Scroll to career">scroll &darr;</a>
+
+  <!-- ===================== CAREER ===================== -->
+  <div class="hero-space" aria-hidden="true"></div>
+
+  <section id="career" class="career">
+    <header class="career-head reveal">
+      <p class="kicker">// two disciplines, one athlete</p>
+      <h2>Precision on the mat.<br />Precision in the data.</h2>
+      <p class="lead">
+        Aarthika is a national-level karate athlete and a data science student. She trains and
+        studies side by side &mdash; turning the same habits of discipline, repetition and calm
+        under pressure into podium-level performance and into models that work in the real world. Her commitment
+        extends beyond sport and technology through NSS volunteering and youth leadership.
+      </p>
+    </header>
+
+    <div class="duo">
+      <!-- ---------- DATA SCIENCE ---------- -->
+      <article id="data-science" class="panel reveal" style="--d: .05s">
+        <p class="tag">01 &nbsp;/&nbsp; DATA SCIENCE</p>
+        <h3>Data Science Student</h3>
+        <p class="desc">
+          Building end-to-end machine learning systems &mdash; from raw time-series and satellite
+          data to forecasting models, live dashboards and chatbots that explain their own
+          predictions.
+        </p>
+
+        <div class="cards">
+          <a class="card project-card" id="riverpulse" href="projects/riverpulse.html" aria-label="Explore RiverPulse project">
+            <h4>RiverPulse</h4>
+            <p>
+              River water-quality forecasting. Time-series data from eight monitoring stations
+              around Pune, modelled with LSTM networks to predict the Water Quality Index (WQI)
+              and explored through an interactive Streamlit dashboard.
+            </p>
+            <ul class="chips"><li>LSTM</li><li>Time-series</li><li>Streamlit</li></ul>
+            <span class="project-link project-card-cta">Explore project <span aria-hidden="true">&rarr;</span></span>
+          </a>
+
+          <a class="card project-card" id="weathergpt" href="projects/weathergpt.html" aria-label="Explore WeatherGPT project">
+            <h4>WeatherGPT</h4>
+            <p>
+              Weather intelligence from satellite data. An automated pipeline ingests real-time
+              satellite weather data, trains ML models to forecast what comes next, and answers
+              questions through a chatbot grounded in those predictions &mdash; every model
+              tested with accuracy metrics.
+            </p>
+            <ul class="chips"><li>ML forecasting</li><li>Chatbot</li><li>Automation</li></ul>
+            <span class="project-link project-card-cta">Explore project <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="card project-card" id="kala-setu" href="projects/kala-setu.html" aria-label="Explore Kala Setu 2047 project">
+            <p class="project-meta">FEATURED PROJECT &middot; VISION 2047</p>
+            <h4>Kala Setu 2047</h4>
+            <p>
+              A cultural and creative economy platform connecting artisans, tourists and
+              traditional knowledge with digital markets, authentic experiences and access to finance.
+              Designed as a prototype for an inclusive, innovation-driven India.
+            </p>
+            <ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>QR Identity</li></ul>
+            <span class="project-link project-card-cta">Explore project <span aria-hidden="true">&rarr;</span></span>
+          </a>
+        </div>
+
+        <p class="mini">TOOLKIT</p>
+        <ul class="chips big">
+          <li>Python</li><li>Machine Learning</li><li>Deep Learning</li>
+          <li>Time-Series</li><li>Data Visualisation</li><li>Streamlit</li>
+        </ul>
+      </article>
+
+      <!-- spine: the two paths run in parallel -->
+      <div class="spine reveal" aria-hidden="true"><span>&amp;</span></div>
+
+      <!-- ---------- KARATE ---------- -->
+      <article id="karate" class="panel reveal" style="--d: .18s">
+        <p class="tag">02 &nbsp;/&nbsp; KARATE</p>
+        <h3>National Karate Athlete</h3>
+        <p class="desc">
+          Competing at national level, where timing, strategy and nerve decide every bout. Years
+          of daily training have built the discipline, fitness and composure that carry over into
+          everything else she does.
+        </p>
+
+        <div class="stats">
+          <div><b>NATIONAL</b><span>level of competition</span></div>
+          <div><b>2ND DAN</b><span>black belt</span></div>
+        </div>
+
+        <div class="cards" aria-label="Karate, service and leadership achievements">
+          <a class="card project-card" id="karate-achievements" href="achievements/karate.html" aria-label="Explore karate achievements">
+            <p class="project-meta">01 / SPORT</p>
+            <h4>Karate Achievements</h4>
+            <p>Competitive karate, state-level success and national and university representation.</p>
+            <ul class="chips"><li>SGFI Gold</li><li>2nd Dan</li><li>National Level</li></ul>
+            <span class="project-link project-card-cta">Explore achievements <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="card project-card" id="nss-achievements" href="achievements/nss.html" aria-label="Explore NSS and community service achievements">
+            <p class="project-meta">02 / SERVICE</p>
+            <h4>NSS &amp; Community Service</h4>
+            <p>Four years of volunteering, community service and public participation.</p>
+            <ul class="chips"><li>NSS Award 2025</li><li>Volunteering</li></ul>
+            <span class="project-link project-card-cta">Explore achievements <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="card project-card" id="youth-achievements" href="achievements/youth-representation.html" aria-label="Explore youth representation achievements">
+            <p class="project-meta">03 / LEADERSHIP</p>
+            <h4>Youth Representation</h4>
+            <p>Youth dialogue, public participation and leadership representation.</p>
+            <ul class="chips"><li>VBYLD</li><li>MY Bharat</li><li>IMC</li></ul>
+            <span class="project-link project-card-cta">Explore achievements <span aria-hidden="true">&rarr;</span></span>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <!-- ---------- WHERE THEY MEET ---------- -->
+    <section class="meet reveal">
+      <p class="kicker">// where the two paths meet</p>
+      <div class="meet-grid">
+        <div><h4>Precision</h4><p>A clean kata and a clean model both come down to the smallest details.</p></div>
+        <div><h4>Iteration</h4><p>Train, review, refine. Whether it is a technique or a training run, progress is repetition.</p></div>
+        <div><h4>Composure</h4><p>Match day or deadline day &mdash; stay calm, trust the preparation, execute.</p></div>
+      </div>
+    </section>
+
+    <!-- ---------- CONTACT ---------- -->
+    <footer id="contact" class="contact reveal">
+      <h2>Let&rsquo;s connect.</h2>
+      <p class="lead">Collaborations, projects, or a conversation about data and sport &mdash; say hello.</p>
+      <nav class="links" aria-label="Social and contact links">
+        <a href="mailto:ku.aarthika3asu@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/aarthika-upadhye" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/aarthikaupadhye" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <p class="fine">&copy; 2026 Aarthika</p>
+    </footer>
+  </section>
+
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+  <script src="portfolio.js"></script>
+</body>
+</html>
